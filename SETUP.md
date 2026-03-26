@@ -86,7 +86,12 @@ See `docs/decisions/README.md` for the ADR format.
 
 ## Step 5: Configure Permissions
 
-Review `.claude/settings.local.json`. The defaults allow read, edit, write, glob, grep, web search, and basic bash (git, ls, cat, mkdir). Tighten or expand as needed for your workflow.
+Copy the example settings and review it:
+```bash
+cp .claude/settings.local.json.example .claude/settings.local.json
+```
+
+The defaults allow read, edit, write, glob, grep, web search, and basic bash (git, ls, cat, mkdir). Tighten or expand as needed for your workflow.
 
 To allow additional bash commands, add them to the `allow` list:
 ```json
